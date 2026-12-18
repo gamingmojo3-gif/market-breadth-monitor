@@ -1,0 +1,14 @@
+period,ticker,change,higher,observed,total,date,source
+daily,SPY,3.3,414,503,503,2026-12-17,Supplied Carson / Yahoo Finance snapshot
+daily,RSP,,,,,2026-12-17,Supplied Carson / Yahoo Finance snapshot
+daily,XLK,5.7,68,76,76,2026-12-17,Supplied Carson / Yahoo Finance snapshot
+daily,XLE,2.6,21,21,21,2026-12-17,Supplied Carson / Yahoo Finance snapshot
+daily,XLI,2.2,72,83,83,2026-12-17,Supplied Carson / Yahoo Finance snapshot
+daily,XLC,2.1,17,22,22,2026-12-17,Supplied Carson / Yahoo Finance snapshot
+daily,XLF,2.0,69,77,77,2026-12-17,Supplied Carson / Yahoo Finance snapshot
+daily,XLU,1.8,30,30,30,2026-12-17,Supplied Carson / Yahoo Finance snapshot
+daily,XLY,1.8,36,48,48,2026-12-17,Supplied Carson / Yahoo Finance snapshot
+daily,XLB,1.1,18,24,24,2026-12-17,Supplied Carson / Yahoo Finance snapshot
+daily,XLRE,1.0,27,30,30,2026-12-17,Supplied Carson / Yahoo Finance snapshot
+daily,XLV,0.8,35,59,59,2026-12-17,Supplied Carson / Yahoo Finance snapshot
+daily,XLP,0.3,21,33,33,2026-12-17,Supplied Carson / Yahoo Finance snapshot
