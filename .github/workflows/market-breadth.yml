@@ -14,20 +14,18 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: market-breadth-pages
   cancel-in-progress: false
 
 jobs:
-  publish:
+  build:
     runs-on: ubuntu-latest
     timeout-minutes: 20
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      contents: read
+      pages: read
     steps:
       - uses: actions/checkout@v6
       - uses: actions/configure-pages@v5
@@ -51,9 +49,40 @@ jobs:
           python update_breadth.py --output /tmp/new-breadth.csv
           python validate_snapshot.py /tmp/new-breadth.csv --previous _site/breadth-snapshot.csv
           cp /tmp/new-breadth.csv _site/breadth-snapshot.csv
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/upload-pages-artifact@v5.0.0
         with:
           path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      pages: write
+      id-token: write
+      actions: read
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url || steps.retry1.outputs.page_url || steps.retry2.outputs.page_url }}
+    steps:
+      - name: Wait for uploaded artifact to be available
+        run: sleep 20
       - name: Deploy website
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5.0.1
+        continue-on-error: true
+      - name: Wait before retry
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+      - name: Retry deployment
+        id: retry1
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v5.0.1
+        continue-on-error: true
+      - name: Wait before final retry
+        if: steps.retry1.outcome == 'failure'
+        run: sleep 60
+      - name: Final deployment attempt
+        id: retry2
+        if: steps.retry1.outcome == 'failure'
+        uses: actions/deploy-pages@v5.0.1
