@@ -1,14 +1,53 @@
 period,ticker,change,higher,observed,total,date,source
-daily,SPY,3.3,414,503,503,2026-12-17,Supplied Carson / Yahoo Finance snapshot
-daily,RSP,,,,,2026-12-17,Supplied Carson / Yahoo Finance snapshot
-daily,XLK,5.7,68,76,76,2026-12-17,Supplied Carson / Yahoo Finance snapshot
-daily,XLE,2.6,21,21,21,2026-12-17,Supplied Carson / Yahoo Finance snapshot
-daily,XLI,2.2,72,83,83,2026-12-17,Supplied Carson / Yahoo Finance snapshot
-daily,XLC,2.1,17,22,22,2026-12-17,Supplied Carson / Yahoo Finance snapshot
-daily,XLF,2.0,69,77,77,2026-12-17,Supplied Carson / Yahoo Finance snapshot
-daily,XLU,1.8,30,30,30,2026-12-17,Supplied Carson / Yahoo Finance snapshot
-daily,XLY,1.8,36,48,48,2026-12-17,Supplied Carson / Yahoo Finance snapshot
-daily,XLB,1.1,18,24,24,2026-12-17,Supplied Carson / Yahoo Finance snapshot
-daily,XLRE,1.0,27,30,30,2026-12-17,Supplied Carson / Yahoo Finance snapshot
-daily,XLV,0.8,35,59,59,2026-12-17,Supplied Carson / Yahoo Finance snapshot
-daily,XLP,0.3,21,33,33,2026-12-17,Supplied Carson / Yahoo Finance snapshot
+daily,SPY,1.1472036,406,503,503,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+daily,RSP,1.16197017,,,,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+daily,XLK,1.68600435,61,76,76,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+daily,XLE,2.31726018,20,21,21,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+daily,XLI,1.42996822,75,83,83,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+daily,XLC,2.58279338,20,22,22,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+daily,XLF,1.21658986,74,77,77,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+daily,XLU,0.58520599,23,30,30,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+daily,XLY,2.00242718,34,48,48,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+daily,XLB,1.0109346,19,24,24,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+daily,XLRE,0.20357385,14,30,30,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+daily,XLV,0.13498313,40,59,59,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+daily,XLP,1.27243808,26,33,33,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+weekly,SPY,3.13346283,273,503,503,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+weekly,RSP,1.47704214,,,,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+weekly,XLK,7.81700519,65,76,76,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+weekly,XLE,2.09112547,19,21,21,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+weekly,XLI,1.49819605,29,83,83,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+weekly,XLC,2.7122004,12,22,22,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+weekly,XLF,1.10476892,41,77,77,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+weekly,XLU,2.77445587,21,30,30,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+weekly,XLY,2.08206819,17,48,48,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+weekly,XLB,-1.80505415,6,24,24,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+weekly,XLRE,1.67546477,15,30,30,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+weekly,XLV,-0.79126268,36,59,59,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+weekly,XLP,-0.15681004,12,33,33,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+monthly,SPY,-0.75451618,177,503,503,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+monthly,RSP,-1.22186495,,,,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+monthly,XLK,3.96663577,50,76,76,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+monthly,XLE,-3.48762456,7,21,21,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+monthly,XLI,-0.58101228,29,83,83,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+monthly,XLC,4.32912319,15,22,22,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+monthly,XLF,-3.44645683,7,77,77,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+monthly,XLU,-1.35445363,6,30,30,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+monthly,XLY,-2.17806966,16,48,48,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+monthly,XLB,-5.55555556,5,24,24,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+monthly,XLRE,1.3962005,12,30,30,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+monthly,XLV,-2.86961266,23,59,59,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+monthly,XLP,-2.26948799,7,33,33,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+yearly,SPY,6.66793759,304,499,503,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+yearly,RSP,12.25725621,,,,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+yearly,XLK,16.87851636,55,76,76,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+yearly,XLE,34.30999776,18,21,21,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+yearly,XLI,7.00103146,52,81,83,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+yearly,XLC,-3.16853551,6,22,22,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+yearly,XLF,0.25561439,33,77,77,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+yearly,XLU,0.65589131,19,30,30,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+yearly,XLY,-1.45716439,19,48,48,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+yearly,XLB,7.96030871,15,24,24,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+yearly,XLRE,9.78934325,19,29,30,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+yearly,XLV,15.0129199,44,59,59,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
+yearly,XLP,14.75283213,24,32,33,2026-12-18,"Historical daily closing prices; Yahoo Finance, StockAnalysis, ChartExchange and BNY filing; lawcal S&P 500 GICS list updated Dec 7; 16:00 ET close"
