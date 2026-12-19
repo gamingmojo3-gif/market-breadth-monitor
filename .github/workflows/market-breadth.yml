@@ -34,7 +34,7 @@ jobs:
           mkdir -p _site
           cp index.html style.css app.js update_breadth.py breadth-snapshot.csv _site/
           if curl --fail --silent --show-error --max-time 20 https://gamingmojo3-gif.github.io/market-breadth-monitor/breadth-snapshot.csv -o /tmp/previous.csv; then
-            if python validate_snapshot.py /tmp/previous.csv --allow-seed; then
+            if python validate_snapshot.py /tmp/previous.csv --allow-seed --previous _site/breadth-snapshot.csv; then
               cp /tmp/previous.csv _site/breadth-snapshot.csv
             fi
           fi
