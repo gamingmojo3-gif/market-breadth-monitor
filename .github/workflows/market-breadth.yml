@@ -38,6 +38,12 @@ jobs:
               cp /tmp/previous.csv _site/breadth-snapshot.csv
             fi
           fi
+          printf '%s\n' '{"date":"2026-12-18","source":"StockAnalysis historical closes","quotes":{"SPY":{"close":727.39,"previous":719.14},"QQQ":{"close":677.9,"previous":667.39},"DIA":{"close":495.34,"previous":490.23},"IWM":{"close":266.81,"previous":264.92}}}' > _site/market-overview.json
+          if curl --fail --silent --show-error --max-time 20 https://gamingmojo3-gif.github.io/market-breadth-monitor/market-overview.json -o /tmp/previous-overview.json; then
+            if python -c 'import json,math,datetime; d=json.load(open("/tmp/previous-overview.json")); assert datetime.date(2026,12,18) <= datetime.date.fromisoformat(d["date"]) <= datetime.date.today(); assert isinstance(d["source"],str); assert all(math.isfinite(d["quotes"][t][k]) and d["quotes"][t][k]>0 for t in ("SPY","QQQ","DIA","IWM") for k in ("close","previous"))'; then
+              cp /tmp/previous-overview.json _site/market-overview.json
+            fi
+          fi
       - uses: actions/setup-python@v6
         if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.refresh_data)
         with:
@@ -49,6 +55,39 @@ jobs:
           python update_breadth.py --output /tmp/new-breadth.csv
           python validate_snapshot.py /tmp/new-breadth.csv --previous _site/breadth-snapshot.csv
           cp /tmp/new-breadth.csv _site/breadth-snapshot.csv
+      - name: Refresh market overview
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.refresh_data)
+        run: |
+          python - <<'PY'
+          import csv, datetime as dt, json, math, pathlib, sys
+          import pandas as pd
+          from update_breadth import close_prices
+          try:
+              with open('_site/breadth-snapshot.csv', newline='', encoding='utf-8-sig') as f:
+                  day = dt.date.fromisoformat(next(r['date'] for r in csv.DictReader(f) if r['period']=='daily' and r['ticker']=='SPY'))
+              tickers = ['SPY','QQQ','DIA','IWM']
+              prices = close_prices(tickers, day-dt.timedelta(days=14), day+dt.timedelta(days=1))
+              end = pd.Timestamp(day)
+              sessions = prices.index[prices['SPY'].notna()]
+              before = sessions[sessions < end]
+              if end not in sessions or len(before)==0:
+                  raise ValueError('Matching SPY closes unavailable')
+              start = before[-1]
+              quotes = {}
+              for ticker in tickers:
+                  c, p = float(prices.at[end,ticker]), float(prices.at[start,ticker])
+                  if not all(math.isfinite(v) and v>0 for v in (c,p)):
+                      raise ValueError(f'Missing {ticker} close')
+                  quotes[ticker] = {'close':round(c,6), 'previous':round(p,6)}
+              dest = pathlib.Path('_site/market-overview.json')
+              previous_date = dt.date.fromisoformat(json.loads(dest.read_text(encoding='utf-8'))['date']) if dest.exists() else dt.date.min
+              if previous_date > day:
+                  raise ValueError('Overview would regress')
+              dest.write_text(json.dumps({'date':day.isoformat(),'source':'Yahoo Finance via yfinance','quotes':quotes},allow_nan=False),encoding='utf-8')
+              print(f'Published overview for {day}')
+          except Exception as exc:
+              print(f'Overview refresh skipped: {exc}', file=sys.stderr)
+          PY
       - uses: actions/upload-pages-artifact@v5.0.0
         with:
           path: _site
